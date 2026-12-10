@@ -1,6 +1,6 @@
 'use strict';
 const tg=window.Telegram?.WebApp;tg?.ready();tg?.expand();
-const $=s=>document.querySelector(s), view=$('#view'), shop='https://coral.club/7362690.html';
+const $=s=>document.querySelector(s), view=$('#view'), shop='https://coralclub.ru/auth/registration?BACK_URL=%2F%3Flanguage%3Dru%26REF_CODE%3D043443929886%26_gl%3D1*7p56c5*_gcl_au*ODk0NTMxOTc4LjE3OTY5NDU2NTU.*_ga*MTM5NjIwNTQzOS4xNzk2OTQ1NjU1*_ga_MLKGZ6XHY5*czE3OTY5NDU2NTUkbzEkZzEkdDE3OTY5NDU2NTkkajU2JGwwJGgw&REF_CODE=043443929886';
 let lang=localStorage.getItem('lang')==='en'?'en':'ru', page=0;
 const tr=(ru,en)=>lang==='ru'?ru:en;
 const products=[['Coral-Mine','💧','Минеральный продукт для воды','Mineral product for water'],['Promarine Collagen Peptides','🌿','Продукт с пептидами коллагена','Collagen peptide product'],['D-Spray 2000','☀️','Продукт с витамином D','Vitamin D product']];
